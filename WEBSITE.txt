@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Title of the webpage</title> <mark> Marked text </mark>
+</head>
+<body>
+  Content of the webpage
+</body>
+</html>
+
+<h3>Heading 3</h3> <mark> Marked text </mark>
+<h4>Heading 4</h4> <em> Emphasized text </em>
+
+
+</body>
+</html>
+
+<html>
+<head>
+<title>
+</title>
+</head>
+<body bgcolor   =   "F4C2D5"  >
+
+This is a sample webpage.
+
+
+</body>
+</html>
+
+<html>
+<head>
+<title>
+</title>
+</head>
+<body background  =  "picture.jpg">
+
+<br><br><br><br><br><br><br><br>
